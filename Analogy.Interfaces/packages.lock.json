@@ -10,9 +10,9 @@
       },
       "Meziantou.Polyfill": {
         "type": "Direct",
-        "requested": "[1.0.171, )",
-        "resolved": "1.0.171",
-        "contentHash": "Q6LX6l3sxv0BIoUIQ0zamVehV/ApKYRwCXdsnnJaarn43FTsJYfsX8MHuiv2uFiDmaSBqYWZjYMmI68ipukNGw=="
+        "requested": "[1.0.174, )",
+        "resolved": "1.0.174",
+        "contentHash": "F4h4mgLwA4SM5qlUw8pS/ghjULA42oW2R8+NqG5DdoG8rcZ+JRbW8p5/Cyxd3cw0bnHtwizxE7gGROvWp+4cQw=="
       },
       "Microsoft.CodeAnalysis.CSharp.CodeStyle": {
         "type": "Direct",

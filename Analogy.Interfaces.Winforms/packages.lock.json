@@ -4,12 +4,11 @@
     ".NETFramework,Version=v4.8": {
       "Analogy.LogViewer.Interfaces": {
         "type": "Direct",
-        "requested": "[9.0.6, )",
-        "resolved": "9.0.6",
-        "contentHash": "PGcqZ8Ll35n00UD5hjdGYl4jDkUXpM9eClRz9FiYHCAItNwKk1FUa/jXQmyV7Z/G/7qNay8cVXdzPxURiAAXRw==",
+        "requested": "[10.0.0, )",
+        "resolved": "10.0.0",
+        "contentHash": "z27Y4XQf4MArSB05fzupVgaxfxFYujQu3R159JpOuhfj69103jGjAi5/iyi2T7fPcFKSOGmaWStibb7spYQn3g==",
         "dependencies": {
-          "Microsoft.Bcl.HashCode": "6.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.9"
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0"
         }
       },
       "Meziantou.Analyzer": {
@@ -20,9 +19,9 @@
       },
       "Meziantou.Polyfill": {
         "type": "Direct",
-        "requested": "[1.0.171, )",
-        "resolved": "1.0.171",
-        "contentHash": "Q6LX6l3sxv0BIoUIQ0zamVehV/ApKYRwCXdsnnJaarn43FTsJYfsX8MHuiv2uFiDmaSBqYWZjYMmI68ipukNGw=="
+        "requested": "[1.0.174, )",
+        "resolved": "1.0.174",
+        "contentHash": "F4h4mgLwA4SM5qlUw8pS/ghjULA42oW2R8+NqG5DdoG8rcZ+JRbW8p5/Cyxd3cw0bnHtwizxE7gGROvWp+4cQw=="
       },
       "Microsoft.CodeAnalysis.CSharp.CodeStyle": {
         "type": "Direct",
@@ -60,11 +59,6 @@
         "dependencies": {
           "System.Threading.Tasks.Extensions": "4.6.3"
         }
-      },
-      "Microsoft.Bcl.HashCode": {
-        "type": "Transitive",
-        "resolved": "6.0.0",
-        "contentHash": "GI4jcoi6eC9ZhNOQylIBaWOQjyGaR8T6N3tC1u8p3EXfndLCVNNWa+Zp+ocjvvS3kNBN09Zma2HXL0ezO0dRfw=="
       },
       "Microsoft.Build.Tasks.Git": {
         "type": "Transitive",
@@ -155,11 +149,11 @@
     "net10.0-windows7.0": {
       "Analogy.LogViewer.Interfaces": {
         "type": "Direct",
-        "requested": "[9.0.6, )",
-        "resolved": "9.0.6",
-        "contentHash": "PGcqZ8Ll35n00UD5hjdGYl4jDkUXpM9eClRz9FiYHCAItNwKk1FUa/jXQmyV7Z/G/7qNay8cVXdzPxURiAAXRw==",
+        "requested": "[10.0.0, )",
+        "resolved": "10.0.0",
+        "contentHash": "z27Y4XQf4MArSB05fzupVgaxfxFYujQu3R159JpOuhfj69103jGjAi5/iyi2T7fPcFKSOGmaWStibb7spYQn3g==",
         "dependencies": {
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.9"
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0"
         }
       },
       "Meziantou.Analyzer": {
@@ -239,9 +233,9 @@
     "net11.0-windows7.0": {
       "Analogy.LogViewer.Interfaces": {
         "type": "Direct",
-        "requested": "[9.0.6, )",
-        "resolved": "9.0.6",
-        "contentHash": "PGcqZ8Ll35n00UD5hjdGYl4jDkUXpM9eClRz9FiYHCAItNwKk1FUa/jXQmyV7Z/G/7qNay8cVXdzPxURiAAXRw=="
+        "requested": "[10.0.0, )",
+        "resolved": "10.0.0",
+        "contentHash": "z27Y4XQf4MArSB05fzupVgaxfxFYujQu3R159JpOuhfj69103jGjAi5/iyi2T7fPcFKSOGmaWStibb7spYQn3g=="
       },
       "Meziantou.Analyzer": {
         "type": "Direct",

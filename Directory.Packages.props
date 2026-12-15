@@ -4,7 +4,7 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Analogy.LogViewer.Interfaces" Version="10.0.0" />
+    <PackageVersion Include="Analogy.LogViewer.Interfaces" Version="10.0.2" />
     <PackageVersion Include="Meziantou.Analyzer" Version="3.0.357" />
     <PackageVersion Include="Meziantou.Polyfill" Version="1.0.174" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />

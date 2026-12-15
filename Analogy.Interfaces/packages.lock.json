@@ -14,12 +14,6 @@
         "resolved": "1.0.174",
         "contentHash": "F4h4mgLwA4SM5qlUw8pS/ghjULA42oW2R8+NqG5DdoG8rcZ+JRbW8p5/Cyxd3cw0bnHtwizxE7gGROvWp+4cQw=="
       },
-      "Microsoft.CodeAnalysis.CSharp.CodeStyle": {
-        "type": "Direct",
-        "requested": "[5.13.0, )",
-        "resolved": "5.13.0",
-        "contentHash": "+H50dOwBzHNw7HJ3m3XzjGH/6SBXjGCPX08mbaAB6c+T1Cp8a0n11jYwW2exASjfDxbWzZxf+TkPyA2739jXxQ=="
-      },
       "Microsoft.Extensions.Logging.Abstractions": {
         "type": "Direct",
         "requested": "[11.0.1, )",
@@ -144,12 +138,6 @@
         "resolved": "3.0.357",
         "contentHash": "nzWNUgf4ajISwua79dVBrv0fFCXwHWIFGUONrKsmdysiuRrkok8UIvmmETY5ZRmRGhcdrCBBBTyj2ce34Dny9w=="
       },
-      "Microsoft.CodeAnalysis.CSharp.CodeStyle": {
-        "type": "Direct",
-        "requested": "[5.13.0, )",
-        "resolved": "5.13.0",
-        "contentHash": "+H50dOwBzHNw7HJ3m3XzjGH/6SBXjGCPX08mbaAB6c+T1Cp8a0n11jYwW2exASjfDxbWzZxf+TkPyA2739jXxQ=="
-      },
       "Microsoft.Extensions.Logging.Abstractions": {
         "type": "Direct",
         "requested": "[11.0.1, )",
@@ -224,12 +212,6 @@
         "requested": "[3.0.357, )",
         "resolved": "3.0.357",
         "contentHash": "nzWNUgf4ajISwua79dVBrv0fFCXwHWIFGUONrKsmdysiuRrkok8UIvmmETY5ZRmRGhcdrCBBBTyj2ce34Dny9w=="
-      },
-      "Microsoft.CodeAnalysis.CSharp.CodeStyle": {
-        "type": "Direct",
-        "requested": "[5.13.0, )",
-        "resolved": "5.13.0",
-        "contentHash": "+H50dOwBzHNw7HJ3m3XzjGH/6SBXjGCPX08mbaAB6c+T1Cp8a0n11jYwW2exASjfDxbWzZxf+TkPyA2739jXxQ=="
       },
       "Microsoft.Extensions.Logging.Abstractions": {
         "type": "Direct",

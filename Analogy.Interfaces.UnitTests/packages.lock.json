@@ -8,12 +8,6 @@
         "resolved": "3.0.357",
         "contentHash": "nzWNUgf4ajISwua79dVBrv0fFCXwHWIFGUONrKsmdysiuRrkok8UIvmmETY5ZRmRGhcdrCBBBTyj2ce34Dny9w=="
       },
-      "Microsoft.CodeAnalysis.CSharp.CodeStyle": {
-        "type": "Direct",
-        "requested": "[5.13.0, )",
-        "resolved": "5.13.0",
-        "contentHash": "+H50dOwBzHNw7HJ3m3XzjGH/6SBXjGCPX08mbaAB6c+T1Cp8a0n11jYwW2exASjfDxbWzZxf+TkPyA2739jXxQ=="
-      },
       "Microsoft.NET.Test.Sdk": {
         "type": "Direct",
         "requested": "[18.13.0, )",
@@ -178,12 +172,6 @@
         "requested": "[3.0.357, )",
         "resolved": "3.0.357",
         "contentHash": "nzWNUgf4ajISwua79dVBrv0fFCXwHWIFGUONrKsmdysiuRrkok8UIvmmETY5ZRmRGhcdrCBBBTyj2ce34Dny9w=="
-      },
-      "Microsoft.CodeAnalysis.CSharp.CodeStyle": {
-        "type": "Direct",
-        "requested": "[5.13.0, )",
-        "resolved": "5.13.0",
-        "contentHash": "+H50dOwBzHNw7HJ3m3XzjGH/6SBXjGCPX08mbaAB6c+T1Cp8a0n11jYwW2exASjfDxbWzZxf+TkPyA2739jXxQ=="
       },
       "Microsoft.NET.Test.Sdk": {
         "type": "Direct",

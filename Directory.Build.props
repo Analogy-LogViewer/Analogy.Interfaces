@@ -15,6 +15,7 @@
 		<RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
 		<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
 		<EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+		<AnalysisLevel>latest</AnalysisLevel>
 		<DisableImplicitNuGetFallbackFolder>true</DisableImplicitNuGetFallbackFolder>
 		<DisableImplicitLibraryPacksFolder>true</DisableImplicitLibraryPacksFolder>
 		<RepositoryUrl>https://github.com/Analogy-LogViewer/Analogy.Interfaces</RepositoryUrl>

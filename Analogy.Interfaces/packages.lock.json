@@ -4,15 +4,15 @@
     ".NETFramework,Version=v4.8": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.357, )",
-        "resolved": "3.0.357",
-        "contentHash": "nzWNUgf4ajISwua79dVBrv0fFCXwHWIFGUONrKsmdysiuRrkok8UIvmmETY5ZRmRGhcdrCBBBTyj2ce34Dny9w=="
+        "requested": "[3.0.362, )",
+        "resolved": "3.0.362",
+        "contentHash": "/HeB5mHXr5oL0TjU/96jCDMh7KDNrmxJQbSSeActdpv+4wK6NfB+HPwEXPAr5fG44V/3BYm3VdjTJXYPwvyORQ=="
       },
       "Meziantou.Polyfill": {
         "type": "Direct",
-        "requested": "[1.0.176, )",
-        "resolved": "1.0.176",
-        "contentHash": "oIliQw3jw7yXigB1jWXt0Q6aem29sFEyBIWrD/EjJI8L9LIlcLFItCOHqGhHCZ1edGFXxUCV5An4JgsejaPOAw=="
+        "requested": "[1.0.177, )",
+        "resolved": "1.0.177",
+        "contentHash": "TAyxkkuL9TQKKnGj3U3eghSXQkHnZ/cRAMbVb3d7LZnhyty3R3vij+vzBpZkBA5yi8/VJgpt2Qs0toEf017SDQ=="
       },
       "Microsoft.Extensions.Logging.Abstractions": {
         "type": "Direct",
@@ -148,9 +148,9 @@
     "net10.0": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.357, )",
-        "resolved": "3.0.357",
-        "contentHash": "nzWNUgf4ajISwua79dVBrv0fFCXwHWIFGUONrKsmdysiuRrkok8UIvmmETY5ZRmRGhcdrCBBBTyj2ce34Dny9w=="
+        "requested": "[3.0.362, )",
+        "resolved": "3.0.362",
+        "contentHash": "/HeB5mHXr5oL0TjU/96jCDMh7KDNrmxJQbSSeActdpv+4wK6NfB+HPwEXPAr5fG44V/3BYm3VdjTJXYPwvyORQ=="
       },
       "Microsoft.Extensions.Logging.Abstractions": {
         "type": "Direct",
@@ -223,9 +223,9 @@
     "net11.0": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.357, )",
-        "resolved": "3.0.357",
-        "contentHash": "nzWNUgf4ajISwua79dVBrv0fFCXwHWIFGUONrKsmdysiuRrkok8UIvmmETY5ZRmRGhcdrCBBBTyj2ce34Dny9w=="
+        "requested": "[3.0.362, )",
+        "resolved": "3.0.362",
+        "contentHash": "/HeB5mHXr5oL0TjU/96jCDMh7KDNrmxJQbSSeActdpv+4wK6NfB+HPwEXPAr5fG44V/3BYm3VdjTJXYPwvyORQ=="
       },
       "Microsoft.Extensions.Logging.Abstractions": {
         "type": "Direct",
